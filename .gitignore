@@ -1,0 +1,17 @@
+# Data files (never commit large generated datasets)
+trips_*/
+zones_*.csv
+lake_*/
+output_*/
+*.parquet
+!sample_*.parquet
+
+# Python / Jupyter / Spark
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+.venv/
+venv/
